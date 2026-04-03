@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.cache/
+*.pem
+.DS_Store
+yarn.lock
