@@ -8,8 +8,6 @@ Author: shota_niimi
 
 ## Visualizations
 
-## Visualizations
-
 | ID                   | Label            | Description                                                                                  | Doc                                  |
 | -------------------- | ---------------- | -------------------------------------------------------------------------------------------- | ------------------------------------ |
 | lcv_sankey_diagram   | Sankey Diagram   | Lookerにネイティブ存在しないSankeyチャートを実現。フロー可視化とExploreドリルダウン対応      | [docs](docs/lcv_sankey_diagram.md)   |
